@@ -1,0 +1,3 @@
+- disk space
+- per-file rebuild
+- drop after chunck
